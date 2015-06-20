@@ -2,7 +2,7 @@
 
 _Number entry buttons and panel(s)_
 
-### Public Values
+### Runtime Values
 _numberEntryValue[]_ - an array containing the values of the numberEntry panel(s) 
 
 ### Properties
