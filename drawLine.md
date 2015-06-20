@@ -2,7 +2,7 @@ _Mouse drawn static lines - Hold down the l-key to begin a line.  Shift snaps th
 
 ###Properties
 
-_type_ - The type ID for the widget type: 21
+_type_ - The type ID for the widget type: 98
 
 _color_ - The HTML color for the line.
 
