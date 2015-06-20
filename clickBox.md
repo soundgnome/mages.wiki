@@ -1,6 +1,6 @@
 _A simple clickable input box that turns gray to indicate that it has been clicked_
 
-### Public Variables
+### Public Values
 _totalBoxes_ - the number of clickBoxes in the current applet
 
 _boxesClicked_ - the number of clickBoxes that the user has clicked
