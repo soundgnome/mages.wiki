@@ -2,7 +2,7 @@
 
 _A configurable number line with draggable/static dot(s).  There may be up to 7 dots colored ROYGBIV_
 
-### Public Values
+### Runtime Values
 _barGraph.value[]_ - An array of the values of each of the bar graph's bars, left to right
 
 _barGraph.topValue_ - The greatest value on the chart
