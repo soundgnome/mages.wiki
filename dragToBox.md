@@ -1,3 +1,5 @@
+![dragToBox](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDragToBox.png)
+
 _A destination for most draggables_
 
 ### Public Values
