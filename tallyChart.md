@@ -1,0 +1,1 @@
+_A settable tally chart_
