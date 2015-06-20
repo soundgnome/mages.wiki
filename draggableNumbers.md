@@ -1,3 +1,5 @@
+![draggableNumbers](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDraggableNumbers.png)
+
 _Draggable digits 0-9 for dragTo boxes_
 
 ### Properties
