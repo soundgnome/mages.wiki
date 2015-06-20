@@ -1,6 +1,6 @@
 _A clickable hundred chart_
 
-### Public Variables
+### Public Values
 
 hundredBoxesClicked - the number of individual boxes that the user has clicked
 
