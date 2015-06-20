@@ -1,3 +1,5 @@
+![hundredChart](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuHundredChart.png)
+
 _A clickable hundred chart_
 
 ### Public Values
