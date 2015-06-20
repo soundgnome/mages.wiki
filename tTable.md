@@ -2,7 +2,7 @@
 
 _A configurable t-table_
 
-### Public Values
+### Runtime Values
 
 tTable.value[] = An array of the values on the chart from top to bottom
 
