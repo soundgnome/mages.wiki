@@ -9,9 +9,6 @@ evaluatedDenominator[] - - an array containing the values of all the evaluated f
 
 evaluatedWhole[] - - an array containing the values of all the evaluated fraction / mixed number whole number values
 
-### Public Values
-randomNumber[] - an array containing the values of the randomNumber widgets 
-
 ### Properties
 _type_ - The type ID for the widget type: 3
 
