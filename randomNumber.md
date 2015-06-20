@@ -1,1 +1,1 @@
-_An evaluated ranged random interval_
+_An evaluated ranged random integer_
