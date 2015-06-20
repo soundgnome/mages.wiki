@@ -1,4 +1,3 @@
-# Widgets
 These pages explain how to use each of the Mages widgets to develop HTML5 math applets.
 
 [[Link Text|WikiLink]]
