@@ -1,3 +1,5 @@
+![evaluatedExpression](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuEvaluatedExpression.png)
+
 _A text area that represents an evaluated expression_
 
 ### Properties
