@@ -1,0 +1,1 @@
+_A settable clock; also provides the drawClock() texture_
