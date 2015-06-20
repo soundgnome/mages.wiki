@@ -1,1 +1,1 @@
-_A destination for all draggables_
+_A destination for most draggables_
