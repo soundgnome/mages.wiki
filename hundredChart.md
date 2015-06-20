@@ -2,7 +2,7 @@
 
 _A clickable hundred chart_
 
-### Public Values
+### Runtime Values
 
 hundredBoxesClicked - the number of individual boxes that the user has clicked
 
