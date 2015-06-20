@@ -1,3 +1,5 @@
+![clock](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClock.png)
+
 _A settable clock; also provides the drawClock() texture_
 
 IN PROGRESS
