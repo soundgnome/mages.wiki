@@ -1,6 +1,6 @@
 _A destination for most draggables_
 
-### Public Variables
+### Public Values
 
 dragToBoxes[i].contents - The value of the contents of any particular dragTo box.
 
