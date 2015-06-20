@@ -1,0 +1,1 @@
+_A destination for all draggables_
