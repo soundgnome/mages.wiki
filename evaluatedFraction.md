@@ -26,8 +26,8 @@ _numeratorExpression_ - An expression representing the numerator part of a mixed
 
 _denominatorExpression_ - An expression representing the denominator part of a mixed number
 
-_draggable_ 0/1 - allow the user to drag
+_draggable_ - (0/1) allow the user to drag
 
-_selectable_ 0/1 - allow the user to select
+_selectable_  - (0/1) - allow the user to select
 
 _selectedExpression_ - if selectable, this is evaluated to determine selectableScore()
