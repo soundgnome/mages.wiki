@@ -1,1 +1,9 @@
 _A hidden evaluated expression, used to create the underlying applet values_
+
+### Public Values
+_hiddenNumber[] - An array containing the runtime value of the hidden number's expression
+
+### Properties
+_type_ - The type ID for the widget type: 13
+
+_expression_ - A string containing the hidden number expression to be evaluated at runtime
