@@ -1,7 +1,7 @@
 _A text area for displaying non-dynamic text_
 
 ### Properties
-_type_ - The type ID for the widget type: 0
+_type_ - The type ID for the widget type: 1
 
 _startX_ - The x-position of the widget
 
