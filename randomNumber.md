@@ -1,7 +1,7 @@
 _An evaluated ranged random integer_
 
 ### Public Values
-randomNumber[] - an array containing the values of the randomNumber widgets 
+_randomNumber[]_ - an array containing the values of the randomNumber widgets 
 
 ### Properties
 _type_ - The type ID for the widget type: 2
