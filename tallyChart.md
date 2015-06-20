@@ -1,7 +1,7 @@
 _A settable tally chart_
 
 ### Public Values
-_tallyTotal[]_ - The current total number of tally marked displayed.
+_tallyTotal_ - The current total number of tally marked displayed.
 
 ### Public Textures
 _drawTally(tallyValue)_ - Returns a tally box texture with the given value displayed
