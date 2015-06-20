@@ -1,3 +1,5 @@
+![evaluatedFraction](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuEvaluatedFraction.png)
+
 _An evaluated fraction / mixed number._
 
 evaluatedNumerator[] - an array containing the values of all the evaluated fraction / mixed number numerator values
