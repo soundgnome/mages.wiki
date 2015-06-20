@@ -2,7 +2,7 @@
 
 _Draggable base ten blocks with a special dragTo mat_
 
-### Public Values
+### Runtime Values
 _baseTenDragToContents_ - The current value of the base ten dragTo mat
 
 ### Properties
