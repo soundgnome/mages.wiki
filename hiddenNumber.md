@@ -2,7 +2,7 @@
 
 _A hidden evaluated expression, used to create the underlying applet values_
 
-### Public Values
+### Runtime Values
 _hiddenNumber[]_ - An array containing the runtime value of the hidden number's expression
 
 ### Properties
