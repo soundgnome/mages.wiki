@@ -11,7 +11,7 @@ A recent version of MAGES is hosted [here](https://phaser-jgordon510.c9.io/Mages
 ### Using MAGES math applets
 Mages already contains many pre-built math applets.
 
-There is a series of example applets which have applet ID's that consist of a single integer in the 1-50 range, as well as debugging and test applets in higher number ranges.  These are accessed by clicking the load button from the main menu and typing the applet ID.
+There is a series of example applets which have applet ID's that consist of a single number in the 1-50 range, as well as debugging and test applets in higher number ranges.  These are accessed by clicking the load button from the main menu and typing the applet ID.
 
 There are also Threads, which allow the user to load a series of applets in sequence, receiving a final score upon completion of the series.  To load a thread, click the thread button and enter the thread number:
 
