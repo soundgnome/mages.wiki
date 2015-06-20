@@ -1,0 +1,1 @@
+_Mouse drawn static boxes_
