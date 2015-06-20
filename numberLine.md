@@ -1,3 +1,5 @@
+![numberLine](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuNumberLine.png)
+
 _A configurable number line with draggable/static dot(s).  There may be up to 7 dots colored ROYGBIV_
 
 ### Public Values
