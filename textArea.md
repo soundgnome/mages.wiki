@@ -1,3 +1,5 @@
+![textArea](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTextArea.png)
+
 _A text area for displaying non-dynamic text_
 
 ### Properties
