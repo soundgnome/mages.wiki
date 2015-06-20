@@ -1,0 +1,1 @@
+_A simple clickable input box that turns gray to indicate that it has been clicked_
