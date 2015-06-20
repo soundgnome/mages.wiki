@@ -2,7 +2,7 @@
 
 _Inequality entry buttons with panel_
 
-### Public Values
+### Runtime Values
 _inequality_ - a string representing the chosen inequality (initializes "==").  This allows you to eval() the inequality concatenating the numbers with the inequality string between them.
 
 ### Properties
