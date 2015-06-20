@@ -1,3 +1,5 @@
+![inequalityEntry](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuInequalityEntry.png)
+
 _Inequality entry buttons with panel_
 
 ### Public Values
