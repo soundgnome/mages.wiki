@@ -1,3 +1,5 @@
+![randomNumber](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuRandomNumber.png)
+
 _An evaluated ranged random integer_
 
 ### Public Values
