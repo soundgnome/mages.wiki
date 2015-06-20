@@ -4,7 +4,7 @@ This wiki contains information and documentation related to the MAGES HTML5 math
 ### Project Goals
 Mages is designed to be used as a general canvas to build math applets for HTML5-based educational software. The current goal is to develop the widgets necessary to build a 4th grade curriculum. Mages is currently in an alpha state, and no support for its use is offered by the author, Jeffrey Gordon. Use it at your own risk.
 
-### Hosted Copy
+### Mages Online
 
 A recent version of MAGES is hosted [here](https://phaser-jgordon510.c9.io/MagesPublic/).
 
