@@ -2,7 +2,7 @@
 
 _A settable tally chart_
 
-### Public Values
+### Runtime Values
 _tallyTotal_ - The current total number of tally marked displayed.
 
 ### Public Textures
