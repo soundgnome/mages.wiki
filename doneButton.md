@@ -1,0 +1,1 @@
+_A button the user clicks to check the applet's input_
