@@ -1,3 +1,5 @@
+![tallyChart](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTallyBox.png)
+
 _A settable tally chart_
 
 ### Public Values
