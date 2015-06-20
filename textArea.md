@@ -1,0 +1,1 @@
+_A text area for displaying non-dynamic text_
