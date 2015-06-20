@@ -1,3 +1,5 @@
+![doneButton](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDoneButton.png)
+
 _A button the user clicks to check the applet's input_
 
 ### Properties
