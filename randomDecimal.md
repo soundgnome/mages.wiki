@@ -1,6 +1,6 @@
 _An evaluated ranged random decimal_
 
-### Public Variables
+### Public Values
 randomNumber[] - an array containing the values of the randomNumber widgets 
 
 ### Properties
