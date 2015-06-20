@@ -1,0 +1,1 @@
+_An evaluated texture area_
