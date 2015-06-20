@@ -1,3 +1,5 @@
+![clickBox](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png)
+
 _A simple clickable input box that turns gray to indicate that it has been clicked_
 
 ### Public Values
