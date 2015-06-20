@@ -7,7 +7,7 @@ dragToBoxes[i].contents - The value of the contents of any particular dragTo box
 valueDragToBoxes() - Returns the place value of the dragTo boxes.  The user should add the dragTo boxes from right to left.
 
 ### Properties
-_type_ - The type ID for the widget type: 0
+_type_ - The type ID for the widget type: 9
 
 _startX_ - The x-position of the widget
 
