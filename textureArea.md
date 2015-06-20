@@ -1,3 +1,5 @@
+![textureArea](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTextureArea.png)
+
 _An evaluated texture area_
 
 ### Public Texture
