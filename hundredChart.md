@@ -13,4 +13,4 @@ _startX_ - The x-position of the widget
 
 _startY_ - The y-position of the widget
 
-_userScale_ - The scale of the widget based on a height and width of 80px
+_userScale_ - The scale of the widget based on a height and width of 20px
