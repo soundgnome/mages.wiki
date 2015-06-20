@@ -1,10 +1,5 @@
 _A text area for displaying non-dynamic text_
 
-### Public Variables
-_totalBoxes_ - the number of clickBoxes in the current applet
-
-_boxesClicked_ - the number of clickBoxes that the user has clicked
-
 ### Properties
 _type_ - The type ID for the widget type: 0
 
