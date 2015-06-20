@@ -1,4 +1,5 @@
 _An evaluated fraction / mixed number._
+
 evaluatedNumerator[] - an array containing the values of all the evaluated fraction / mixed number numerator values
 evaluatedDenominator[] - - an array containing the values of all the evaluated fraction / mixed number denominator values
 evaluatedWhole[] - - an array containing the values of all the evaluated fraction / mixed number whole number values
