@@ -1,3 +1,5 @@
+![protractorAngle](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuProtractorAngle.png)
+
 _A draggable protractor with a variable angle texture_
 
 ### Public values
