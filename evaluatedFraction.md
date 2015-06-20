@@ -6,7 +6,7 @@ evaluatedDenominator[] - - an array containing the values of all the evaluated f
 
 evaluatedWhole[] - - an array containing the values of all the evaluated fraction / mixed number whole number values
 
-### Public Variables
+### Public Values
 randomNumber[] - an array containing the values of the randomNumber widgets 
 
 ### Properties
