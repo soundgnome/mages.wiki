@@ -2,7 +2,7 @@
 
 _An evaluated ranged random integer_
 
-### Public Values
+### Public Runtime
 _randomNumber[]_ - an array containing the values of the randomNumber widgets 
 
 ### Properties
