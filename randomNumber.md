@@ -20,8 +20,8 @@ _randomCeiling_ - Top range for the random number
 
 _randomFloor_ - Bottom range for the random number
 
-_draggable_ 0/1 - allow the user to drag
+_draggable_ - (0/1) allow the user to drag
 
-_selectable_ 0/1 - allow the user to select
+_selectable_ - (0/1) allow the user to select
 
 _selectedExpression_ - if selectable, this is evaluated to determine selectableScore()
