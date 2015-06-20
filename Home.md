@@ -14,11 +14,12 @@ There are also Threads, which allow the user to load a series of applets in sequ
 1. 4th Grade - Place Value
 2. 4th Grade - Multiplication
 
+### Widgets
+Mages is modularly designed.  [[Widgets|widgets]] are the basic building blocks of a Mages applet.  Each widget's wiki page provides details on the widget's properties and use.
+
 ### Demo Video
 
 This demo video shows how Mages is used to build math applets.  In it, Mages creator Jeffrey Gordon, walks through the steps to create three math applets: an addition applet, a bar graph applet, and a number line applet.
 
 [![Click to watch the Mages demo build video.](http://img.youtube.com/vi/zOboDzJOdY8/0.jpg)](http://www.youtube.com/watch?v=zOboDzJOdY8)
 
-### Widgets
-Mages is modularly designed.  [[Widgets|widgets]] are the basic building blocks of a Mages applet.  Each widget's wiki page provides details on the widget's properties and use.
