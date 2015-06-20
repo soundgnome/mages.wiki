@@ -1,7 +1,7 @@
 _A configurable bar graph_
 
 ### Public Values
-_barGraph.value[] - An array of the values of each of the bar graph's bars, left to right
+_barGraph.value[]_ - An array of the values of each of the bar graph's bars, left to right
 
 _barGraph.topValue_ - The greatest value on the chart
 
