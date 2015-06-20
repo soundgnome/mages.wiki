@@ -44,6 +44,8 @@ These pages explain how to use each of the Mages widgets to develop HTML5 math a
 
 [[Texture Area|textureArea]]
 
+[[Timer|timer]]
+
 [[Line|drawLine]]
 
 [[Box|drawBox]]
