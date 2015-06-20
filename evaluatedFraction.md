@@ -2,6 +2,7 @@
 
 _An evaluated fraction / mixed number._
 
+### Runtime Values
 evaluatedNumerator[] - an array containing the values of all the evaluated fraction / mixed number numerator values
 
 evaluatedDenominator[] - - an array containing the values of all the evaluated fraction / mixed number denominator values
