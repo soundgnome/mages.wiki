@@ -1,7 +1,7 @@
 _A hidden evaluated expression, used to create the underlying applet values_
 
 ### Public Values
-_hiddenNumber[] - An array containing the runtime value of the hidden number's expression
+_hiddenNumber[]_ - An array containing the runtime value of the hidden number's expression
 
 ### Properties
 _type_ - The type ID for the widget type: 13
