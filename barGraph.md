@@ -2,8 +2,11 @@ _A configurable bar graph_
 
 ### Public Values
 _barGraph.value[] - An array of the values of each of the bar graph's bars, left to right
+
 _barGraph.topValue_ - The greatest value on the chart
+
 _barGraph.topSpot_ - The index position of the greatest bar
+
 _barGraph.totalValue_ - The total value of all the bars on the chart
 
 ### Properties
