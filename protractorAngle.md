@@ -2,7 +2,7 @@
 
 _A draggable protractor with a variable angle texture_
 
-### Public values
+### Runtime values
 
 protractorAngle.angle - The measure in degrees of the currently displayed angle.  
 
