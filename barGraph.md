@@ -1,3 +1,5 @@
+![barGraph](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuBarGraph.png)
+
 _A configurable bar graph_
 
 ### Public Values
