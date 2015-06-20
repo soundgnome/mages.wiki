@@ -10,7 +10,7 @@ _barGraph.topSpot_ - The index position of the greatest bar
 _barGraph.totalValue_ - The total value of all the bars on the chart
 
 ### Properties
-_type_ - The type ID for the widget type: 17
+_type_ - The type ID for the widget type: 18
 
 _startX_ - The x-position of the widget
 
