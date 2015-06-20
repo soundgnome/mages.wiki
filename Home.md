@@ -4,6 +4,10 @@ This wiki contains information and documentation related to the MAGES HTML5 math
 ### Project Goals
 Mages is designed to be used as a general canvas to build math applets for HTML5-based educational software. The current goal is to develop the widgets necessary to build a 4th grade curriculum. Mages is currently in an alpha state, and no support for its use is offered by the author, Jeffrey Gordon. Use it at your own risk.
 
+### Hosted Copy
+
+A recent version of MAGES is hosted [here](https://phaser-jgordon510.c9.io/MagesPublic/).
+
 ### Using MAGES math applets
 Mages already contains many pre-built math applets.
 
@@ -22,4 +26,5 @@ Mages is modularly designed.  [[Widgets|widgets]] are the basic building blocks 
 This demo video shows how Mages is used to build math applets.  In it, Mages creator Jeffrey Gordon, walks through the steps to create three math applets: an addition applet, a bar graph applet, and a number line applet.
 
 [![Click to watch the Mages demo build video.](http://img.youtube.com/vi/zOboDzJOdY8/0.jpg)](http://www.youtube.com/watch?v=zOboDzJOdY8)
+
 
