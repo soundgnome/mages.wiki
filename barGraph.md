@@ -30,9 +30,9 @@ _numberLabel_ - The label for the value axis
 
 _numberedAxis_ - The axis that is to contain the values, IN PROGRESS
 
-_itemList_ - An array of stings of the bar labels        
+_itemList[]_ - An array of stings of the bar labels        
 
 _itemLabel_ - The label for the bar axis                  
 
-_itemValueList_ - An array of the bar's values
+_itemValueList[]_ - An array of the bar's values
                         
