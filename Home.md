@@ -15,4 +15,4 @@ There are also Threads, which allow the user to load a series of applets in sequ
 2. 4th Grade - Multiplication
 
 ### Widgets
-Mages is modularly designed.  [[Widgets|widgets]] are the basic building blocks of a Mages applet.  The widget's wiki page provides details on the widget's properties and use.
+Mages is modularly designed.  [[Widgets|widgets]] are the basic building blocks of a Mages applet.  Each widget's wiki page provides details on the widget's properties and use.
