@@ -1,3 +1,5 @@
+![randomDecimal](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuRandomDecimal.png)
+
 _An evaluated ranged random decimal_
 
 ### Public Values
