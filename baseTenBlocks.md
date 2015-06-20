@@ -1,3 +1,5 @@
+![baseTenBlocks](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDraggableBaseTenBlocks.png)
+
 _Draggable base ten blocks with a special dragTo mat_
 
 ### Public Values
