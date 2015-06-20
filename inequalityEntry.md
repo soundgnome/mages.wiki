@@ -13,5 +13,3 @@ _inequalityEntryY_ - The y-position of the inequality entry buttons
 _displayX[]_ - The x-positions of the inequality entry panels
 
 _displayY[]_ - The y-positions of the inequality entry panels
-
-"inequalityEntryX":piece[item].x , 
