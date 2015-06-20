@@ -1,3 +1,5 @@
+![hiddenNumber](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuHiddenNumber.png)
+
 _A hidden evaluated expression, used to create the underlying applet values_
 
 ### Public Values
