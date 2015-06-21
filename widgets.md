@@ -47,8 +47,8 @@ These pages explain how to use each of the Mages widgets to develop HTML5 math a
   [20]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuMultipleChoice.png (hover text)
   [21]: [[protractorAngle]]
   [22]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuProtractorAngle.png (hover text)
-  [23]: [[tallyChart]]
-  [24]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTallyChart.png (hover text)
+  [23]: [[test]]
+  [24]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTallyBox.png (hover text)
   [25]: [[baseTenBlocks]]
   [26]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuBaseTenBlocks.png (hover text)
   [27]: [[numberEntry]]
