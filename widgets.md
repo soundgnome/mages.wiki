@@ -24,45 +24,45 @@ These pages explain how to use each of the Mages widgets to develop HTML5 math a
 
   [1]: https://github.com/soundgnome/mages/wiki/clickBox
   [2]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
-  [3]: https://github.com/soundgnome/mages/wiki/clickBoxtextArea
+  [3]: https://github.com/soundgnome/mages/wiki/textArea
   [4]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTextArea.png (hover text)
-  [5]: https://github.com/soundgnome/mages/wiki/clickBoxrandomNumber
+  [5]: https://github.com/soundgnome/mages/wiki/randomNumber
   [6]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuRandomNumber.png (hover text)
-  [7]: https://github.com/soundgnome/mages/wiki/clickBoxevaluatedFraction
+  [7]: https://github.com/soundgnome/mages/wiki/evaluatedFraction
   [8]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuEvaluatedFraction.png (hover text)
-  [9]: https://github.com/soundgnome/mages/wiki/clickBoxhundredChart
+  [9]: https://github.com/soundgnome/mages/wiki/hundredChart
   [10]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuHundredChart.png (hover text)
-  [11]: https://github.com/soundgnome/mages/wiki/clickBoxdoneButton
+  [11]: https://github.com/soundgnome/mages/wiki/doneButton
   [12]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDoneButton.png (hover text)
-  [13]: https://github.com/soundgnome/mages/wiki/clickBoxrandomDecimal
+  [13]: https://github.com/soundgnome/mages/wiki/randomDecimal
   [14]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuRandomDecimal.png (hover text)
-  [15]: https://github.com/soundgnome/mages/wiki/clickBoxdraggableNumbers
+  [15]: https://github.com/soundgnome/mages/wiki/draggableNumbers
   [16]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDraggableNumbers.png (hover text)
-  [17]: https://github.com/soundgnome/mages/wiki/clickBoxdragToBox
+  [17]: https://github.com/soundgnome/mages/wiki/dragToBox
   [18]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDragToBox.png (hover text)
-  [19]: https://github.com/soundgnome/mages/wiki/clickBoxmultipleChoice
+  [19]: https://github.com/soundgnome/mages/wiki/multipleChoice
   [20]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuMultipleChoice.png (hover text)
-  [21]: https://github.com/soundgnome/mages/wiki/clickBoxprotractorAngle
+  [21]: https://github.com/soundgnome/mages/wiki/protractorAngle
   [22]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuProtractorAngle.png (hover text)
-  [23]: https://github.com/soundgnome/mages/wiki/clickBoxtest
+  [23]: https://github.com/soundgnome/mages/wiki/test
   [24]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTallyBox.png (hover text)
-  [25]: https://github.com/soundgnome/mages/wiki/clickBoxbaseTenBlocks
+  [25]: https://github.com/soundgnome/mages/wiki/baseTenBlocks
   [26]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDraggableBaseTenBlocks.png (hover text)
-  [27]: https://github.com/soundgnome/mages/wiki/clickBoxnumberEntry
+  [27]: https://github.com/soundgnome/mages/wiki/numberEntry
   [28]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuNumberEntry.png (hover text)
-  [29]: https://github.com/soundgnome/mages/wiki/clickBoxevaluatedExpression
+  [29]: https://github.com/soundgnome/mages/wiki/evaluatedExpression
   [30]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuEvaluatedExpression.png (hover text)
-  [31]: https://github.com/soundgnome/mages/wiki/clickBoxhiddenNumber
+  [31]: https://github.com/soundgnome/mages/wiki/hiddenNumber
   [32]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuHiddenNumber.png (hover text)
-  [33]: https://github.com/soundgnome/mages/wiki/clickBoxinequalityEntry
+  [33]: https://github.com/soundgnome/mages/wiki/inequalityEntry
   [34]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuInequalityEntry.png (hover text)
-  [35]: https://github.com/soundgnome/mages/wiki/clickBoxbarGraph
+  [35]: https://github.com/soundgnome/mages/wiki/barGraph
   [36]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuBarGraph.png (hover text)
-  [37]: https://github.com/soundgnome/mages/wiki/clickBoxnumberLine
+  [37]: https://github.com/soundgnome/mages/wiki/numberLine
   [38]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuNumberLine.png (hover text)
-  [39]: https://github.com/soundgnome/mages/wiki/clickBoxtextureArea
+  [39]: https://github.com/soundgnome/mages/wiki/textureArea
   [40]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTextureArea.png (hover text)
-  [41]: https://github.com/soundgnome/mages/wiki/clickBoxtTable
+  [41]: https://github.com/soundgnome/mages/wiki/tTable
   [42]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTTable.png (hover text)
 
 [[Timer|timer]]
