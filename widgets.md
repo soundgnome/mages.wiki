@@ -21,9 +21,6 @@ These pages explain how to use each of the Mages widgets to develop HTML5 math a
 [![alt text][38]][37]
 [![alt text][40]][39]
 [![alt text][42]][41]
-[![alt text][44]][43]
-[![alt text][46]][45]
-[![alt text][48]][47]
 
   [1]: [[clickBox]]
   [2]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
