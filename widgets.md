@@ -30,31 +30,31 @@ These pages explain how to use each of the Mages widgets to develop HTML5 math a
   [3]: [[textArea]]
   [4]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTextArea.png (hover text)
   [5]: [[randomNumber]]
-  [6]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuRandomNumber.png (hover text)
+  [6]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [7]: [[evaluatedFraction]]
-  [8]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuEvaluatedFraction.png (hover text)
+  [8]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [9]: [[hundredChart]]
-  [10]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuHundredChart.png (hover text)
+  [10]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [11]: [[doneButton]]
-  [12]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDoneButton.png (hover text)
+  [12]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [13]: [[randomDecimal]]
-  [14]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuRandomDecimal.png (hover text)
+  [14]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [15]: [[draggableNumbers]]
-  [16]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDraggableNumbers.png (hover text)
+  [16]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [17]: [[dragToBox]]
-  [18]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuDragToBox.png (hover text)
+  [18]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [19]: [[multipleChoice]]
-  [20]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuMultipleChoice.png (hover text)
+  [20]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [21]: [[protractorAngle]]
-  [22]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuProtractorAngle.png (hover text)
-  [23]: [[baseTenBlocks]]
-  [24]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuBaseTenBlocks.png (hover text)
+  [22]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
+  [23]: [[tallyChart]]
+  [24]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [25]: [[baseTenBlocks]]
-  [26]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuBaseTenBlocks.png (hover text)
+  [26]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [27]: [[numberEntry]]
-  [28]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuNumberEntry.png (hover text)
+  [28]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [28]: [[evaluatedExpression]]
-  [30]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuEvaluatedExpression.png
+  [30]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [31]: [[hiddenNumber]]
   [32]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [33]: [[inequalityEntry]]
