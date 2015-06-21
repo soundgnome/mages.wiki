@@ -67,9 +67,10 @@ These pages explain how to use each of the Mages widgets to develop HTML5 math a
   [40]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTextureArea.png (hover text)
   [41]: [[tTable]]
   [42]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTTable.png (hover text)
-  [43]: [[timer]]
-  [44]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTimer.png (hover text)
-  [45]: [[drawLine]]
-  [46]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
-  [47]: [[drawBox]]
-  [48]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
+
+[[Timer|timer]]
+
+### Mouse Drawn Widgets
+[[Drawn Line|widgets/drawLine]]
+
+[[Drawn Box|widgets/drawBox]]
