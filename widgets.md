@@ -54,7 +54,7 @@ These pages explain how to use each of the Mages widgets to develop HTML5 math a
   [27]: [[numberEntry]]
   [28]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuNumberEntry.png (hover text)
   [28]: [[evaluatedExpression]]
-  [30]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuEvaluatedExpression.png (hover text)
+  [30]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuEvaluatedExpression.png
   [31]: [[hiddenNumber]]
   [32]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
   [33]: [[inequalityEntry]]
