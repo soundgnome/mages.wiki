@@ -3,13 +3,7 @@
 _A configurable bar graph_
 
 ### Runtime Values
-_barGraph.value[]_ - An array of the values of each of the bar graph's bars, left to right
-
-_barGraph.topValue_ - The greatest value on the chart
-
-_barGraph.topSpot_ - The index position of the greatest bar
-
-_barGraph.totalValue_ - The total value of all the bars on the chart
+_numberLine.dotValue_ - An array containing the values of the dot(s) dragged to the number line. 
 
 ### Properties
 _type_ - The type ID for the widget type: 18
