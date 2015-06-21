@@ -1,11 +1,5 @@
 These pages explain how to use each of the Mages widgets to develop HTML5 math applets.
 
-[![alt text][2]][1]
-[1]: test 
-[2]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text) 
-[![alt text][2]][1]
-[1]: test 
-[2]: https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png (hover text)
 ![clickBox](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuClickBox.png)
 ![textArea](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuTextArea.png)
 ![randomNumber](https://raw.githubusercontent.com/soundgnome/mages/master/webroot/assets/menuRandomNumber.png)
