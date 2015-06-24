@@ -22,7 +22,7 @@ _interval_ - The interval for the labeled values
 
 _numberLabel_ - The label for the value axis
 
-_numberedAxis_ - The axis that is to contain the values, IN PROGRESS
+_numberedAxis_ - (x/y) The axis that is to contain the values, IN PROGRESS
 
 _itemList[]_ - An array of stings of the bar labels        
 
