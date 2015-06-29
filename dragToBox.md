@@ -6,6 +6,8 @@ _A destination for most draggables_
 
 dragToBoxes[i].contents - The value of the contents of any particular dragTo box.
 
+dragToBoxes[i].contentsID - The index ID of the current contents of any particular dragTo box.
+
 valueDragToBoxes() - Returns the place value of the dragTo boxes.  The user should add the dragTo boxes from right to left.
 
 ### Properties
